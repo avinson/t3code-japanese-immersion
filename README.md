@@ -24,7 +24,7 @@ Open **あ** in a thread header to switch immersion on or off. Try a reply conta
 | Intensive | Five per paragraph |
 | Full | Every eligible occurrence |
 
-**Advanced** lets you choose kana, kanji or furigana, include verbs and adjust the daily target. Choose **Full** and **All vocabulary** to see every eligible match without scheduling filters. Code blocks, links and many ambiguous English words are skipped. Only finished assistant replies are eligible. Copying keeps the original English.
+In **Advanced**, turn on **Include katakana** for loanwords such as メニュー (menu) and コーヒー (coffee). They share the existing substitution limit and have offline audio. **Include katakana** and **Include verbs** both start unchecked. You can also choose kana, kanji or furigana and adjust the daily target. Choose **Full** and **All vocabulary** to see every eligible match without scheduling filters. Code blocks, links and many ambiguous English words are skipped. Only finished assistant replies are eligible. Copying keeps the original English.
 
 ## How learning works
 
