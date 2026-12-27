@@ -30,7 +30,7 @@ Open **あ** in a thread header to switch immersion on or off. Try a reply conta
 
 The default FSRS mode favors due reviews and words already introduced today. New words are picked from the reply in Core frequency order. The daily target starts at 20 different new words. After that, a reply with no due or already introduced match can still introduce one new word. The target resets at local midnight. Old replies can also introduce vocabulary when first rendered.
 
-- **❌ Again**, **👍 Good** and **🚀 Easy** update one word’s review schedule. Each word can be graded once per reply. Scheduled reviews wait for a matching reply.
+- **❌ Again**, **👍 Good** and **🚀 Easy** update one word’s review schedule. The selected grade follows the word across replies. Click another emoji to correct the latest review, or click the same one to confirm without changing the schedule. When the word is due, the selection clears. Words reviewed several times in v0.1.0 become editable after their next review.
 - **Seen** counts distinct messages in which at least half the word was on screen for a continuous second in a visible tab. Reopening a reply doesn't count twice. Sightings never grade a word.
 - The catalog has 5,999 entries. Conservative matching makes a subset eligible for substitution. The audio uses original Anki recordings where available and ElevenLabs for missing words. You don't need API keys. Matching, playback and progress tracking run locally. Your usual coding agents still use their normal connections.
 
