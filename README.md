@@ -20,11 +20,15 @@ Open **あ** in a thread header to switch immersion on or off. Try a reply conta
 | --- | --- |
 | Light | One per reply |
 | Casual | One per paragraph |
-| Balanced (default) | Three per paragraph |
+| Balanced | Three per paragraph |
 | Intensive | Five per paragraph |
 | Full | Every eligible occurrence |
 
-In **Advanced**, turn on **Include katakana** for loanwords such as メニュー (menu) and コーヒー (coffee). They share the existing substitution limit and have offline audio. **Include katakana** and **Include verbs** both start unchecked. You can also choose kana, kanji or furigana and adjust the daily target. Choose **Full** and **All vocabulary** to see every eligible match without scheduling filters. Code blocks, links and many ambiguous English words are skipped. Only finished assistant replies are eligible. Copying keeps the original English.
+In **Advanced**, turn on **Include katakana** for Core loanwords plus 2,000 extra words, including サーバー (server), ファイル (file) and データベース (database). All have offline audio.
+
+Set **Native vocabulary intensity** and **Katakana intensity** independently. Native vocabulary starts at Balanced and katakana starts at Light when enabled. For reading practice, try **Full** for native vocabulary and **Light** for katakana. You’ll see every eligible native match plus at most one katakana word per reply. Both groups share the daily new-word target.
+
+**Include katakana** and **Include verbs** both start unchecked. You can also choose kana, kanji or furigana and adjust the daily target. Choose **Full** and **All vocabulary** to see every eligible match without scheduling filters. Code blocks, links and many ambiguous English words are skipped. Only finished assistant replies are eligible. Copying keeps the original English.
 
 ## How learning works
 
@@ -32,7 +36,7 @@ The default FSRS mode favors due reviews and words already introduced today. New
 
 - **❌ Again**, **👍 Good** and **🚀 Easy** update one word’s review schedule. The selected grade follows the word across replies. Click another emoji to correct the latest review, or click the same one to confirm without changing the schedule. When the word is due, the selection clears. Words reviewed several times in v0.1.0 become editable after their next review.
 - **Seen** counts distinct messages in which at least half the word was on screen for a continuous second in a visible tab. Reopening a reply doesn't count twice. Sightings never grade a word.
-- The catalog has 5,999 entries. Conservative matching makes a subset eligible for substitution. The audio uses original Anki recordings where available and ElevenLabs for missing words. You don't need API keys. Matching, playback and progress tracking run locally. Your usual coding agents still use their normal connections.
+- The catalog has 5,999 Core entries and 2,000 supplemental katakana entries. Conservative matching makes a subset eligible for substitution. The audio uses original Anki recordings where available and ElevenLabs for missing words. You don't need API keys. Matching, playback and progress tracking run locally. Your usual coding agents still use their normal connections.
 
 ## Update or remove
 
